@@ -1,0 +1,4611 @@
+[
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_001_slice231.jpg",
+        "bboxes": [],
+        "labels": []
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_001_slice243.jpg",
+        "bboxes": [
+            [
+                130,
+                60,
+                138,
+                67
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_003_slice138.jpg",
+        "bboxes": [],
+        "labels": []
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_003_slice139.jpg",
+        "bboxes": [
+            [
+                121,
+                194,
+                125,
+                199
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_003_slice145.jpg",
+        "bboxes": [
+            [
+                119,
+                193,
+                127,
+                201
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_004_slice223.jpg",
+        "bboxes": [
+            [
+                159,
+                162,
+                168,
+                171
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_004_slice225.jpg",
+        "bboxes": [
+            [
+                160,
+                162,
+                166,
+                168
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_005_slice157.jpg",
+        "bboxes": [
+            [
+                143,
+                63,
+                151,
+                71
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_005_slice161.jpg",
+        "bboxes": [
+            [
+                140,
+                62,
+                153,
+                75
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_005_slice163.jpg",
+        "bboxes": [
+            [
+                138,
+                59,
+                153,
+                76
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_005_slice164.jpg",
+        "bboxes": [
+            [
+                138,
+                60,
+                153,
+                76
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_005_slice168.jpg",
+        "bboxes": [
+            [
+                135,
+                59,
+                156,
+                82
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_005_slice177.jpg",
+        "bboxes": [
+            [
+                138,
+                61,
+                152,
+                77
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_006_slice449.jpg",
+        "bboxes": [
+            [
+                97,
+                149,
+                100,
+                151
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_006_slice452.jpg",
+        "bboxes": [
+            [
+                98,
+                148,
+                105,
+                153
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_006_slice454.jpg",
+        "bboxes": [
+            [
+                97,
+                147,
+                105,
+                153
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_006_slice457.jpg",
+        "bboxes": [
+            [
+                96,
+                146,
+                105,
+                154
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_006_slice460.jpg",
+        "bboxes": [
+            [
+                95,
+                146,
+                105,
+                154
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_006_slice462.jpg",
+        "bboxes": [
+            [
+                94,
+                145,
+                105,
+                153
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_006_slice464.jpg",
+        "bboxes": [
+            [
+                94,
+                144,
+                107,
+                154
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_006_slice465.jpg",
+        "bboxes": [
+            [
+                94,
+                143,
+                106,
+                154
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_006_slice473.jpg",
+        "bboxes": [
+            [
+                93,
+                144,
+                103,
+                155
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_006_slice474.jpg",
+        "bboxes": [
+            [
+                93,
+                145,
+                104,
+                155
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_006_slice482.jpg",
+        "bboxes": [
+            [
+                94,
+                145,
+                103,
+                154
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_009_slice207.jpg",
+        "bboxes": [
+            [
+                119,
+                97,
+                130,
+                107
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_009_slice211.jpg",
+        "bboxes": [
+            [
+                116,
+                94,
+                129,
+                108
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_009_slice214.jpg",
+        "bboxes": [
+            [
+                115,
+                94,
+                129,
+                109
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_009_slice220.jpg",
+        "bboxes": [
+            [
+                114,
+                94,
+                133,
+                110
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_009_slice226.jpg",
+        "bboxes": [
+            [
+                111,
+                92,
+                136,
+                113
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_009_slice231.jpg",
+        "bboxes": [
+            [
+                109,
+                88,
+                141,
+                115
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_009_slice233.jpg",
+        "bboxes": [
+            [
+                109,
+                86,
+                141,
+                115
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_009_slice237.jpg",
+        "bboxes": [
+            [
+                108,
+                86,
+                142,
+                118
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_009_slice238.jpg",
+        "bboxes": [
+            [
+                107,
+                85,
+                143,
+                117
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_009_slice249.jpg",
+        "bboxes": [
+            [
+                107,
+                85,
+                139,
+                119
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_009_slice260.jpg",
+        "bboxes": [
+            [
+                108,
+                89,
+                127,
+                110
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_010_slice107.jpg",
+        "bboxes": [
+            [
+                60,
+                153,
+                83,
+                174
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_010_slice108.jpg",
+        "bboxes": [
+            [
+                61,
+                154,
+                82,
+                174
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_010_slice110.jpg",
+        "bboxes": [
+            [
+                59,
+                155,
+                86,
+                173
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_010_slice112.jpg",
+        "bboxes": [
+            [
+                60,
+                153,
+                88,
+                171
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_010_slice87.jpg",
+        "bboxes": [],
+        "labels": []
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_010_slice88.jpg",
+        "bboxes": [
+            [
+                60,
+                163,
+                63,
+                165
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_010_slice95.jpg",
+        "bboxes": [
+            [
+                60,
+                153,
+                77,
+                170
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_014_slice341.jpg",
+        "bboxes": [
+            [
+                73,
+                56,
+                94,
+                69
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_014_slice343.jpg",
+        "bboxes": [
+            [
+                75,
+                55,
+                94,
+                70
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_014_slice349.jpg",
+        "bboxes": [
+            [
+                74,
+                54,
+                96,
+                75
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_014_slice351.jpg",
+        "bboxes": [
+            [
+                73,
+                53,
+                98,
+                75
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_014_slice378.jpg",
+        "bboxes": [
+            [
+                76,
+                50,
+                100,
+                74
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_014_slice381.jpg",
+        "bboxes": [
+            [
+                76,
+                50,
+                98,
+                74
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_014_slice388.jpg",
+        "bboxes": [
+            [
+                78,
+                51,
+                97,
+                73
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_014_slice390.jpg",
+        "bboxes": [
+            [
+                79,
+                52,
+                97,
+                73
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_014_slice401.jpg",
+        "bboxes": [
+            [
+                83,
+                59,
+                95,
+                69
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_015_slice154.jpg",
+        "bboxes": [
+            [
+                103,
+                57,
+                113,
+                64
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_016_slice147.jpg",
+        "bboxes": [
+            [
+                137,
+                169,
+                143,
+                173
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_016_slice152.jpg",
+        "bboxes": [
+            [
+                133,
+                168,
+                143,
+                176
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_016_slice153.jpg",
+        "bboxes": [
+            [
+                128,
+                167,
+                143,
+                176
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_016_slice154.jpg",
+        "bboxes": [
+            [
+                128,
+                168,
+                144,
+                177
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_016_slice156.jpg",
+        "bboxes": [
+            [
+                129,
+                167,
+                142,
+                178
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_016_slice161.jpg",
+        "bboxes": [
+            [
+                129,
+                166,
+                143,
+                183
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_016_slice163.jpg",
+        "bboxes": [
+            [
+                130,
+                169,
+                144,
+                185
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_016_slice164.jpg",
+        "bboxes": [
+            [
+                131,
+                170,
+                144,
+                184
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_018_slice172.jpg",
+        "bboxes": [],
+        "labels": []
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_018_slice175.jpg",
+        "bboxes": [
+            [
+                159,
+                69,
+                176,
+                94
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_018_slice178.jpg",
+        "bboxes": [
+            [
+                159,
+                70,
+                177,
+                89
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_018_slice179.jpg",
+        "bboxes": [
+            [
+                159,
+                69,
+                177,
+                89
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_020_slice210.jpg",
+        "bboxes": [
+            [
+                128,
+                70,
+                138,
+                77
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_020_slice212.jpg",
+        "bboxes": [
+            [
+                125,
+                66,
+                141,
+                77
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_020_slice216.jpg",
+        "bboxes": [
+            [
+                122,
+                66,
+                142,
+                81
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_022_slice211.jpg",
+        "bboxes": [],
+        "labels": []
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_022_slice217.jpg",
+        "bboxes": [
+            [
+                81,
+                80,
+                91,
+                96
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_022_slice221.jpg",
+        "bboxes": [
+            [
+                80,
+                78,
+                96,
+                97
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_022_slice237.jpg",
+        "bboxes": [
+            [
+                101,
+                98,
+                103,
+                99
+            ],
+            [
+                66,
+                77,
+                101,
+                98
+            ]
+        ],
+        "labels": [
+            1,
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_022_slice238.jpg",
+        "bboxes": [
+            [
+                67,
+                76,
+                105,
+                106
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_022_slice244.jpg",
+        "bboxes": [
+            [
+                66,
+                70,
+                104,
+                107
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_022_slice245.jpg",
+        "bboxes": [
+            [
+                66,
+                70,
+                104,
+                105
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_022_slice251.jpg",
+        "bboxes": [
+            [
+                67,
+                71,
+                105,
+                108
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_022_slice253.jpg",
+        "bboxes": [
+            [
+                68,
+                71,
+                104,
+                107
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_022_slice257.jpg",
+        "bboxes": [
+            [
+                69,
+                67,
+                101,
+                109
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_022_slice258.jpg",
+        "bboxes": [
+            [
+                68,
+                66,
+                98,
+                104
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_022_slice259.jpg",
+        "bboxes": [
+            [
+                68,
+                66,
+                96,
+                101
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_022_slice269.jpg",
+        "bboxes": [
+            [
+                67,
+                61,
+                100,
+                100
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_022_slice272.jpg",
+        "bboxes": [
+            [
+                79,
+                63,
+                100,
+                95
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_022_slice273.jpg",
+        "bboxes": [
+            [
+                79,
+                62,
+                100,
+                95
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_022_slice274.jpg",
+        "bboxes": [
+            [
+                79,
+                61,
+                98,
+                93
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_022_slice277.jpg",
+        "bboxes": [
+            [
+                81,
+                59,
+                95,
+                92
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_022_slice278.jpg",
+        "bboxes": [
+            [
+                81,
+                60,
+                96,
+                92
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_023_slice364.jpg",
+        "bboxes": [],
+        "labels": []
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_023_slice367.jpg",
+        "bboxes": [
+            [
+                100,
+                150,
+                110,
+                159
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_023_slice371.jpg",
+        "bboxes": [
+            [
+                100,
+                149,
+                109,
+                159
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_023_slice372.jpg",
+        "bboxes": [
+            [
+                99,
+                148,
+                110,
+                159
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_023_slice395.jpg",
+        "bboxes": [
+            [
+                94,
+                155,
+                103,
+                164
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_023_slice399.jpg",
+        "bboxes": [
+            [
+                94,
+                155,
+                103,
+                163
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_023_slice406.jpg",
+        "bboxes": [
+            [
+                91,
+                158,
+                103,
+                162
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_025_slice236.jpg",
+        "bboxes": [
+            [
+                173,
+                179,
+                179,
+                186
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_026_slice176.jpg",
+        "bboxes": [
+            [
+                161,
+                99,
+                162,
+                100
+            ],
+            [
+                129,
+                87,
+                160,
+                111
+            ]
+        ],
+        "labels": [
+            1,
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_026_slice184.jpg",
+        "bboxes": [
+            [
+                132,
+                88,
+                151,
+                103
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_027_slice93.jpg",
+        "bboxes": [
+            [
+                63,
+                90,
+                89,
+                110
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_028_slice110.jpg",
+        "bboxes": [
+            [
+                61,
+                143,
+                85,
+                176
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_028_slice115.jpg",
+        "bboxes": [
+            [
+                61,
+                143,
+                96,
+                168
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_028_slice119.jpg",
+        "bboxes": [
+            [
+                61,
+                143,
+                98,
+                169
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_028_slice122.jpg",
+        "bboxes": [
+            [
+                60,
+                144,
+                99,
+                173
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_028_slice132.jpg",
+        "bboxes": [
+            [
+                63,
+                139,
+                92,
+                173
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_028_slice152.jpg",
+        "bboxes": [
+            [
+                72,
+                143,
+                103,
+                170
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_028_slice155.jpg",
+        "bboxes": [
+            [
+                69,
+                143,
+                102,
+                168
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_028_slice157.jpg",
+        "bboxes": [
+            [
+                73,
+                144,
+                103,
+                167
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_028_slice161.jpg",
+        "bboxes": [
+            [
+                74,
+                147,
+                101,
+                165
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_028_slice90.jpg",
+        "bboxes": [],
+        "labels": []
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_028_slice98.jpg",
+        "bboxes": [
+            [
+                66,
+                147,
+                81,
+                169
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_029_slice207.jpg",
+        "bboxes": [
+            [
+                103,
+                163,
+                113,
+                172
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_029_slice210.jpg",
+        "bboxes": [
+            [
+                103,
+                162,
+                114,
+                173
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_029_slice214.jpg",
+        "bboxes": [
+            [
+                101,
+                159,
+                115,
+                173
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_031_slice234.jpg",
+        "bboxes": [
+            [
+                80,
+                79,
+                112,
+                115
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_031_slice237.jpg",
+        "bboxes": [
+            [
+                80,
+                79,
+                109,
+                113
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_031_slice238.jpg",
+        "bboxes": [
+            [
+                81,
+                78,
+                109,
+                113
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_031_slice240.jpg",
+        "bboxes": [
+            [
+                80,
+                78,
+                114,
+                116
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_031_slice243.jpg",
+        "bboxes": [
+            [
+                82,
+                76,
+                113,
+                116
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_031_slice245.jpg",
+        "bboxes": [
+            [
+                82,
+                79,
+                109,
+                114
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_031_slice248.jpg",
+        "bboxes": [
+            [
+                84,
+                77,
+                108,
+                114
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_031_slice249.jpg",
+        "bboxes": [
+            [
+                84,
+                78,
+                112,
+                114
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_031_slice252.jpg",
+        "bboxes": [
+            [
+                86,
+                77,
+                111,
+                113
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_031_slice254.jpg",
+        "bboxes": [
+            [
+                86,
+                80,
+                110,
+                108
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_031_slice256.jpg",
+        "bboxes": [
+            [
+                87,
+                81,
+                109,
+                109
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_031_slice257.jpg",
+        "bboxes": [
+            [
+                88,
+                82,
+                108,
+                107
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_031_slice262.jpg",
+        "bboxes": [
+            [
+                89,
+                85,
+                105,
+                104
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_031_slice263.jpg",
+        "bboxes": [
+            [
+                91,
+                84,
+                105,
+                104
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_031_slice267.jpg",
+        "bboxes": [
+            [
+                109,
+                97,
+                121,
+                110
+            ],
+            [
+                95,
+                85,
+                107,
+                106
+            ]
+        ],
+        "labels": [
+            1,
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_031_slice270.jpg",
+        "bboxes": [
+            [
+                97,
+                89,
+                122,
+                114
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_031_slice275.jpg",
+        "bboxes": [
+            [
+                97,
+                82,
+                121,
+                110
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_031_slice283.jpg",
+        "bboxes": [
+            [
+                105,
+                90,
+                114,
+                108
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_033_slice139.jpg",
+        "bboxes": [],
+        "labels": []
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_033_slice142.jpg",
+        "bboxes": [
+            [
+                101,
+                139,
+                107,
+                147
+            ],
+            [
+                67,
+                136,
+                88,
+                154
+            ]
+        ],
+        "labels": [
+            1,
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_033_slice144.jpg",
+        "bboxes": [
+            [
+                103,
+                138,
+                108,
+                147
+            ],
+            [
+                66,
+                137,
+                90,
+                154
+            ]
+        ],
+        "labels": [
+            1,
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_033_slice145.jpg",
+        "bboxes": [
+            [
+                67,
+                138,
+                107,
+                155
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_033_slice153.jpg",
+        "bboxes": [
+            [
+                69,
+                139,
+                107,
+                158
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_033_slice154.jpg",
+        "bboxes": [
+            [
+                69,
+                139,
+                105,
+                161
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_033_slice157.jpg",
+        "bboxes": [
+            [
+                71,
+                140,
+                105,
+                155
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_033_slice161.jpg",
+        "bboxes": [
+            [
+                67,
+                139,
+                105,
+                156
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_033_slice166.jpg",
+        "bboxes": [
+            [
+                68,
+                140,
+                93,
+                157
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_034_slice165.jpg",
+        "bboxes": [
+            [
+                76,
+                61,
+                95,
+                77
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_034_slice171.jpg",
+        "bboxes": [
+            [
+                75,
+                61,
+                97,
+                77
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_034_slice174.jpg",
+        "bboxes": [
+            [
+                79,
+                63,
+                95,
+                78
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_034_slice177.jpg",
+        "bboxes": [
+            [
+                80,
+                62,
+                96,
+                77
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_034_slice183.jpg",
+        "bboxes": [
+            [
+                82,
+                66,
+                92,
+                76
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_036_slice101.jpg",
+        "bboxes": [
+            [
+                127,
+                172,
+                131,
+                174
+            ],
+            [
+                121,
+                168,
+                149,
+                197
+            ]
+        ],
+        "labels": [
+            1,
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_036_slice90.jpg",
+        "bboxes": [
+            [
+                135,
+                169,
+                148,
+                182
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_036_slice91.jpg",
+        "bboxes": [
+            [
+                134,
+                170,
+                148,
+                184
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_036_slice93.jpg",
+        "bboxes": [
+            [
+                132,
+                171,
+                147,
+                184
+            ],
+            [
+                129,
+                165,
+                133,
+                169
+            ]
+        ],
+        "labels": [
+            1,
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_036_slice96.jpg",
+        "bboxes": [
+            [
+                128,
+                166,
+                147,
+                186
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_037_slice108.jpg",
+        "bboxes": [
+            [
+                121,
+                116,
+                124,
+                119
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_038_slice80.jpg",
+        "bboxes": [
+            [
+                128,
+                87,
+                136,
+                99
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_038_slice81.jpg",
+        "bboxes": [
+            [
+                125,
+                83,
+                142,
+                98
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_038_slice85.jpg",
+        "bboxes": [
+            [
+                124,
+                80,
+                138,
+                96
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_038_slice87.jpg",
+        "bboxes": [
+            [
+                128,
+                87,
+                133,
+                91
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_041_slice157.jpg",
+        "bboxes": [
+            [
+                72,
+                81,
+                103,
+                112
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_041_slice163.jpg",
+        "bboxes": [
+            [
+                73,
+                84,
+                102,
+                114
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_041_slice166.jpg",
+        "bboxes": [
+            [
+                74,
+                85,
+                100,
+                113
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_041_slice170.jpg",
+        "bboxes": [
+            [
+                73,
+                83,
+                98,
+                114
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_041_slice171.jpg",
+        "bboxes": [
+            [
+                73,
+                79,
+                98,
+                116
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_041_slice172.jpg",
+        "bboxes": [
+            [
+                73,
+                79,
+                98,
+                116
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_041_slice180.jpg",
+        "bboxes": [
+            [
+                80,
+                81,
+                96,
+                110
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_043_slice100.jpg",
+        "bboxes": [
+            [
+                111,
+                65,
+                123,
+                82
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_043_slice101.jpg",
+        "bboxes": [
+            [
+                108,
+                70,
+                119,
+                84
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_043_slice97.jpg",
+        "bboxes": [
+            [
+                117,
+                73,
+                120,
+                78
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_043_slice98.jpg",
+        "bboxes": [
+            [
+                112,
+                70,
+                121,
+                82
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_044_slice135.jpg",
+        "bboxes": [],
+        "labels": []
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_044_slice138.jpg",
+        "bboxes": [
+            [
+                78,
+                175,
+                81,
+                177
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_044_slice146.jpg",
+        "bboxes": [
+            [
+                78,
+                170,
+                87,
+                179
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_044_slice152.jpg",
+        "bboxes": [
+            [
+                77,
+                165,
+                90,
+                181
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_044_slice155.jpg",
+        "bboxes": [
+            [
+                79,
+                163,
+                94,
+                179
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_044_slice163.jpg",
+        "bboxes": [
+            [
+                78,
+                159,
+                94,
+                178
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_044_slice165.jpg",
+        "bboxes": [
+            [
+                78,
+                159,
+                89,
+                177
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_044_slice166.jpg",
+        "bboxes": [
+            [
+                78,
+                161,
+                90,
+                177
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_044_slice168.jpg",
+        "bboxes": [
+            [
+                79,
+                164,
+                91,
+                178
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_045_slice112.jpg",
+        "bboxes": [
+            [
+                72,
+                152,
+                85,
+                174
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_046_slice140.jpg",
+        "bboxes": [
+            [
+                96,
+                173,
+                101,
+                176
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_046_slice152.jpg",
+        "bboxes": [
+            [
+                89,
+                163,
+                102,
+                186
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_046_slice155.jpg",
+        "bboxes": [
+            [
+                87,
+                164,
+                103,
+                186
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_046_slice157.jpg",
+        "bboxes": [
+            [
+                87,
+                163,
+                101,
+                186
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_046_slice162.jpg",
+        "bboxes": [
+            [
+                88,
+                165,
+                100,
+                185
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_046_slice163.jpg",
+        "bboxes": [
+            [
+                87,
+                164,
+                99,
+                182
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_047_slice536.jpg",
+        "bboxes": [
+            [
+                126,
+                53,
+                139,
+                64
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_048_slice130.jpg",
+        "bboxes": [
+            [
+                62,
+                86,
+                72,
+                95
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_048_slice134.jpg",
+        "bboxes": [
+            [
+                62,
+                86,
+                74,
+                98
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_048_slice140.jpg",
+        "bboxes": [
+            [
+                62,
+                85,
+                72,
+                96
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_049_slice201.jpg",
+        "bboxes": [
+            [
+                95,
+                86,
+                105,
+                95
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_051_slice90.jpg",
+        "bboxes": [],
+        "labels": []
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_051_slice93.jpg",
+        "bboxes": [
+            [
+                106,
+                197,
+                118,
+                212
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_051_slice95.jpg",
+        "bboxes": [
+            [
+                98,
+                194,
+                119,
+                212
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_051_slice96.jpg",
+        "bboxes": [
+            [
+                95,
+                194,
+                119,
+                212
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_051_slice97.jpg",
+        "bboxes": [
+            [
+                95,
+                195,
+                121,
+                213
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_051_slice99.jpg",
+        "bboxes": [
+            [
+                100,
+                197,
+                120,
+                212
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_053_slice151.jpg",
+        "bboxes": [
+            [
+                108,
+                87,
+                114,
+                94
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_053_slice155.jpg",
+        "bboxes": [
+            [
+                105,
+                83,
+                123,
+                115
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_053_slice159.jpg",
+        "bboxes": [
+            [
+                96,
+                96,
+                97,
+                97
+            ],
+            [
+                98,
+                81,
+                128,
+                117
+            ]
+        ],
+        "labels": [
+            1,
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_053_slice162.jpg",
+        "bboxes": [
+            [
+                101,
+                80,
+                135,
+                115
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_053_slice165.jpg",
+        "bboxes": [
+            [
+                99,
+                79,
+                131,
+                116
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_053_slice177.jpg",
+        "bboxes": [
+            [
+                94,
+                74,
+                141,
+                117
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_053_slice179.jpg",
+        "bboxes": [
+            [
+                93,
+                75,
+                142,
+                118
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_053_slice184.jpg",
+        "bboxes": [
+            [
+                91,
+                74,
+                143,
+                116
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_053_slice187.jpg",
+        "bboxes": [
+            [
+                92,
+                73,
+                143,
+                117
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_053_slice192.jpg",
+        "bboxes": [
+            [
+                94,
+                73,
+                144,
+                117
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_053_slice193.jpg",
+        "bboxes": [
+            [
+                95,
+                73,
+                143,
+                116
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_053_slice198.jpg",
+        "bboxes": [
+            [
+                96,
+                75,
+                147,
+                116
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_053_slice200.jpg",
+        "bboxes": [
+            [
+                98,
+                75,
+                147,
+                118
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_053_slice209.jpg",
+        "bboxes": [
+            [
+                101,
+                76,
+                141,
+                114
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_053_slice211.jpg",
+        "bboxes": [
+            [
+                104,
+                78,
+                139,
+                114
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_053_slice212.jpg",
+        "bboxes": [
+            [
+                102,
+                79,
+                139,
+                114
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_053_slice219.jpg",
+        "bboxes": [
+            [
+                112,
+                84,
+                132,
+                110
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_053_slice221.jpg",
+        "bboxes": [
+            [
+                110,
+                86,
+                131,
+                108
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_054_slice159.jpg",
+        "bboxes": [
+            [
+                144,
+                90,
+                147,
+                94
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_054_slice161.jpg",
+        "bboxes": [
+            [
+                141,
+                90,
+                148,
+                98
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_054_slice165.jpg",
+        "bboxes": [
+            [
+                139,
+                86,
+                151,
+                99
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_054_slice166.jpg",
+        "bboxes": [
+            [
+                136,
+                84,
+                151,
+                99
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_054_slice168.jpg",
+        "bboxes": [
+            [
+                136,
+                84,
+                153,
+                98
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_054_slice169.jpg",
+        "bboxes": [
+            [
+                136,
+                83,
+                155,
+                98
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_054_slice176.jpg",
+        "bboxes": [
+            [
+                140,
+                79,
+                154,
+                96
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_055_slice145.jpg",
+        "bboxes": [
+            [
+                115,
+                178,
+                123,
+                190
+            ],
+            [
+                131,
+                160,
+                165,
+                168
+            ]
+        ],
+        "labels": [
+            1,
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_055_slice148.jpg",
+        "bboxes": [
+            [
+                115,
+                161,
+                162,
+                193
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_055_slice149.jpg",
+        "bboxes": [
+            [
+                114,
+                160,
+                163,
+                196
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_055_slice151.jpg",
+        "bboxes": [
+            [
+                116,
+                157,
+                161,
+                194
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_055_slice152.jpg",
+        "bboxes": [
+            [
+                118,
+                159,
+                158,
+                191
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_055_slice153.jpg",
+        "bboxes": [
+            [
+                117,
+                161,
+                154,
+                192
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_055_slice158.jpg",
+        "bboxes": [
+            [
+                125,
+                163,
+                149,
+                184
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_055_slice162.jpg",
+        "bboxes": [
+            [
+                124,
+                165,
+                149,
+                182
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_055_slice166.jpg",
+        "bboxes": [
+            [
+                126,
+                167,
+                142,
+                181
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_055_slice170.jpg",
+        "bboxes": [
+            [
+                127,
+                174,
+                134,
+                182
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_057_slice48.jpg",
+        "bboxes": [
+            [
+                90,
+                185,
+                104,
+                197
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_058_slice149.jpg",
+        "bboxes": [
+            [
+                95,
+                78,
+                98,
+                81
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_058_slice156.jpg",
+        "bboxes": [
+            [
+                94,
+                78,
+                100,
+                85
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_059_slice130.jpg",
+        "bboxes": [
+            [
+                122,
+                178,
+                132,
+                188
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_059_slice131.jpg",
+        "bboxes": [
+            [
+                122,
+                179,
+                133,
+                190
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_061_slice88.jpg",
+        "bboxes": [
+            [
+                71,
+                175,
+                77,
+                182
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_061_slice93.jpg",
+        "bboxes": [
+            [
+                71,
+                175,
+                80,
+                185
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_061_slice97.jpg",
+        "bboxes": [
+            [
+                73,
+                177,
+                78,
+                182
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_062_slice149.jpg",
+        "bboxes": [
+            [
+                124,
+                191,
+                136,
+                204
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_064_slice119.jpg",
+        "bboxes": [],
+        "labels": []
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_064_slice126.jpg",
+        "bboxes": [
+            [
+                142,
+                185,
+                168,
+                205
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_064_slice147.jpg",
+        "bboxes": [
+            [
+                138,
+                171,
+                182,
+                208
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_064_slice148.jpg",
+        "bboxes": [
+            [
+                136,
+                170,
+                183,
+                208
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_064_slice157.jpg",
+        "bboxes": [
+            [
+                135,
+                174,
+                182,
+                207
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_064_slice169.jpg",
+        "bboxes": [
+            [
+                134,
+                180,
+                169,
+                205
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_064_slice172.jpg",
+        "bboxes": [
+            [
+                136,
+                182,
+                166,
+                205
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_064_slice173.jpg",
+        "bboxes": [
+            [
+                136,
+                184,
+                164,
+                203
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_065_slice74.jpg",
+        "bboxes": [],
+        "labels": []
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_065_slice90.jpg",
+        "bboxes": [
+            [
+                96,
+                189,
+                121,
+                205
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_066_slice68.jpg",
+        "bboxes": [
+            [
+                80,
+                100,
+                83,
+                102
+            ],
+            [
+                75,
+                99,
+                79,
+                102
+            ]
+        ],
+        "labels": [
+            1,
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_066_slice74.jpg",
+        "bboxes": [
+            [
+                75,
+                97,
+                91,
+                110
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_066_slice77.jpg",
+        "bboxes": [
+            [
+                74,
+                97,
+                91,
+                111
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_066_slice79.jpg",
+        "bboxes": [
+            [
+                73,
+                95,
+                90,
+                111
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_066_slice86.jpg",
+        "bboxes": [
+            [
+                73,
+                96,
+                86,
+                111
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_066_slice90.jpg",
+        "bboxes": [
+            [
+                75,
+                99,
+                84,
+                110
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_066_slice91.jpg",
+        "bboxes": [
+            [
+                74,
+                100,
+                84,
+                110
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_069_slice91.jpg",
+        "bboxes": [],
+        "labels": []
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_070_slice151.jpg",
+        "bboxes": [
+            [
+                165,
+                195,
+                172,
+                202
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_070_slice156.jpg",
+        "bboxes": [
+            [
+                163,
+                192,
+                175,
+                203
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_070_slice158.jpg",
+        "bboxes": [
+            [
+                161,
+                193,
+                174,
+                203
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_070_slice159.jpg",
+        "bboxes": [
+            [
+                161,
+                191,
+                174,
+                203
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_071_slice153.jpg",
+        "bboxes": [
+            [
+                137,
+                63,
+                144,
+                72
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_071_slice160.jpg",
+        "bboxes": [
+            [
+                134,
+                62,
+                143,
+                75
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_071_slice161.jpg",
+        "bboxes": [
+            [
+                134,
+                62,
+                143,
+                75
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_073_slice318.jpg",
+        "bboxes": [
+            [
+                124,
+                166,
+                144,
+                181
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_073_slice321.jpg",
+        "bboxes": [
+            [
+                125,
+                169,
+                142,
+                182
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_073_slice323.jpg",
+        "bboxes": [
+            [
+                124,
+                169,
+                143,
+                182
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_073_slice332.jpg",
+        "bboxes": [
+            [
+                122,
+                168,
+                148,
+                188
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_073_slice339.jpg",
+        "bboxes": [
+            [
+                122,
+                167,
+                138,
+                185
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_073_slice342.jpg",
+        "bboxes": [
+            [
+                121,
+                168,
+                136,
+                184
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_073_slice349.jpg",
+        "bboxes": [
+            [
+                129,
+                177,
+                134,
+                182
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_073_slice353.jpg",
+        "bboxes": [
+            [
+                132,
+                178,
+                134,
+                183
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_073_slice354.jpg",
+        "bboxes": [
+            [
+                132,
+                178,
+                134,
+                182
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_074_slice259.jpg",
+        "bboxes": [],
+        "labels": []
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_074_slice261.jpg",
+        "bboxes": [],
+        "labels": []
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_074_slice265.jpg",
+        "bboxes": [],
+        "labels": []
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_074_slice284.jpg",
+        "bboxes": [
+            [
+                127,
+                161,
+                155,
+                182
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_074_slice287.jpg",
+        "bboxes": [
+            [
+                126,
+                159,
+                157,
+                184
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_074_slice291.jpg",
+        "bboxes": [
+            [
+                124,
+                161,
+                163,
+                189
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_074_slice293.jpg",
+        "bboxes": [
+            [
+                124,
+                158,
+                166,
+                189
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_074_slice299.jpg",
+        "bboxes": [
+            [
+                123,
+                162,
+                150,
+                185
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_074_slice303.jpg",
+        "bboxes": [
+            [
+                121,
+                163,
+                150,
+                183
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_074_slice308.jpg",
+        "bboxes": [
+            [
+                103,
+                161,
+                140,
+                180
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_074_slice309.jpg",
+        "bboxes": [
+            [
+                101,
+                162,
+                139,
+                179
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_074_slice311.jpg",
+        "bboxes": [
+            [
+                100,
+                163,
+                138,
+                180
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_074_slice312.jpg",
+        "bboxes": [
+            [
+                101,
+                161,
+                139,
+                179
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_074_slice313.jpg",
+        "bboxes": [
+            [
+                99,
+                165,
+                137,
+                179
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_074_slice329.jpg",
+        "bboxes": [
+            [
+                121,
+                162,
+                131,
+                171
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_074_slice333.jpg",
+        "bboxes": [
+            [
+                120,
+                162,
+                129,
+                171
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_075_slice305.jpg",
+        "bboxes": [
+            [
+                113,
+                169,
+                128,
+                185
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_075_slice311.jpg",
+        "bboxes": [
+            [
+                111,
+                170,
+                130,
+                186
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_075_slice312.jpg",
+        "bboxes": [
+            [
+                111,
+                170,
+                130,
+                187
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_075_slice324.jpg",
+        "bboxes": [
+            [
+                108,
+                171,
+                126,
+                186
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_075_slice325.jpg",
+        "bboxes": [
+            [
+                111,
+                171,
+                124,
+                187
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_075_slice327.jpg",
+        "bboxes": [
+            [
+                111,
+                171,
+                123,
+                184
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_078_slice68.jpg",
+        "bboxes": [
+            [
+                87,
+                179,
+                94,
+                188
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_078_slice75.jpg",
+        "bboxes": [
+            [
+                74,
+                192,
+                86,
+                202
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_079_slice155.jpg",
+        "bboxes": [
+            [
+                74,
+                69,
+                82,
+                75
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_079_slice161.jpg",
+        "bboxes": [
+            [
+                74,
+                66,
+                82,
+                75
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_079_slice168.jpg",
+        "bboxes": [
+            [
+                75,
+                69,
+                82,
+                76
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_079_slice172.jpg",
+        "bboxes": [
+            [
+                79,
+                69,
+                82,
+                72
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_080_slice312.jpg",
+        "bboxes": [
+            [
+                94,
+                164,
+                100,
+                168
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_080_slice323.jpg",
+        "bboxes": [
+            [
+                88,
+                162,
+                96,
+                173
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_080_slice326.jpg",
+        "bboxes": [
+            [
+                88,
+                164,
+                96,
+                174
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_080_slice327.jpg",
+        "bboxes": [
+            [
+                90,
+                165,
+                96,
+                171
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_081_slice190.jpg",
+        "bboxes": [
+            [
+                90,
+                65,
+                101,
+                77
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_081_slice192.jpg",
+        "bboxes": [
+            [
+                87,
+                67,
+                101,
+                77
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_081_slice197.jpg",
+        "bboxes": [
+            [
+                89,
+                69,
+                99,
+                78
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_081_slice198.jpg",
+        "bboxes": [
+            [
+                89,
+                68,
+                101,
+                78
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_083_slice107.jpg",
+        "bboxes": [
+            [
+                150,
+                51,
+                157,
+                59
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_084_slice164.jpg",
+        "bboxes": [
+            [
+                134,
+                169,
+                138,
+                172
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_084_slice169.jpg",
+        "bboxes": [
+            [
+                129,
+                164,
+                139,
+                173
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_084_slice180.jpg",
+        "bboxes": [
+            [
+                119,
+                160,
+                139,
+                183
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_084_slice183.jpg",
+        "bboxes": [
+            [
+                118,
+                159,
+                142,
+                186
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_084_slice188.jpg",
+        "bboxes": [
+            [
+                122,
+                162,
+                141,
+                189
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_084_slice189.jpg",
+        "bboxes": [
+            [
+                130,
+                170,
+                142,
+                185
+            ],
+            [
+                124,
+                163,
+                135,
+                170
+            ]
+        ],
+        "labels": [
+            1,
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_084_slice191.jpg",
+        "bboxes": [
+            [
+                134,
+                185,
+                138,
+                189
+            ],
+            [
+                128,
+                185,
+                132,
+                189
+            ],
+            [
+                131,
+                171,
+                142,
+                180
+            ],
+            [
+                122,
+                162,
+                133,
+                169
+            ]
+        ],
+        "labels": [
+            1,
+            1,
+            1,
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_084_slice193.jpg",
+        "bboxes": [
+            [
+                132,
+                171,
+                145,
+                186
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_086_slice186.jpg",
+        "bboxes": [
+            [
+                100,
+                58,
+                122,
+                81
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_086_slice189.jpg",
+        "bboxes": [
+            [
+                99,
+                55,
+                127,
+                85
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_086_slice208.jpg",
+        "bboxes": [
+            [
+                97,
+                58,
+                114,
+                74
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_086_slice209.jpg",
+        "bboxes": [
+            [
+                96,
+                58,
+                114,
+                76
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_086_slice210.jpg",
+        "bboxes": [
+            [
+                109,
+                64,
+                114,
+                73
+            ],
+            [
+                96,
+                58,
+                107,
+                65
+            ]
+        ],
+        "labels": [
+            1,
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_086_slice212.jpg",
+        "bboxes": [
+            [
+                111,
+                65,
+                114,
+                73
+            ],
+            [
+                96,
+                58,
+                103,
+                61
+            ]
+        ],
+        "labels": [
+            1,
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_086_slice214.jpg",
+        "bboxes": [
+            [
+                110,
+                64,
+                114,
+                75
+            ],
+            [
+                92,
+                57,
+                98,
+                62
+            ]
+        ],
+        "labels": [
+            1,
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_086_slice217.jpg",
+        "bboxes": [
+            [
+                111,
+                69,
+                115,
+                73
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_092_slice107.jpg",
+        "bboxes": [
+            [
+                133,
+                80,
+                135,
+                83
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_092_slice108.jpg",
+        "bboxes": [
+            [
+                132,
+                79,
+                136,
+                85
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_092_slice118.jpg",
+        "bboxes": [
+            [
+                128,
+                76,
+                137,
+                90
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_093_slice124.jpg",
+        "bboxes": [
+            [
+                73,
+                67,
+                76,
+                72
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_093_slice131.jpg",
+        "bboxes": [
+            [
+                66,
+                65,
+                78,
+                78
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_095_slice103.jpg",
+        "bboxes": [
+            [
+                150,
+                75,
+                164,
+                83
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_095_slice111.jpg",
+        "bboxes": [
+            [
+                147,
+                75,
+                164,
+                86
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_096_slice102.jpg",
+        "bboxes": [
+            [
+                117,
+                54,
+                123,
+                60
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_096_slice103.jpg",
+        "bboxes": [
+            [
+                117,
+                55,
+                122,
+                60
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    },
+    {
+        "image": "E:/lung_tumor/new_data/test/image\\lung_096_slice99.jpg",
+        "bboxes": [
+            [
+                117,
+                53,
+                124,
+                61
+            ]
+        ],
+        "labels": [
+            1
+        ]
+    }
+]
